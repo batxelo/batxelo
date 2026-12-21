@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner@x1.png">
-    <img src="assets/banner@x1png" alt="batxelo" width="100%">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner@1x.png">
+    <img src="assets/banner@1xpng" alt="batxelo" width="100%">
   </picture>
 </p>
 
@@ -19,7 +19,7 @@ i build software and turn data into decisions.
 ![data analysis](https://img.shields.io/badge/data%20analysis-2B2B2B?style=flat-square)
 ![dashboards](https://img.shields.io/badge/dashboards-2B2B2B?style=flat-square)
 
-### find me
+### Connect
 
 [m-bastos.com](https://m-bastos.com) · [email]
 [LinkedIn](https://linkedin.com/in/batxelo)
