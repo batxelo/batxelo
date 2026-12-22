@@ -22,6 +22,4 @@ Currently working on a streamlit dashboard and next website.
 
 ### Connect
 
-[m-bastos.com](https://m-bastos.com)
-
-[LinkedIn](https://linkedin.com/in/batxelo)
+[m-bastos.com](https://m-bastos.com) · [LinkedIn](https://linkedin.com/in/batxelo)
