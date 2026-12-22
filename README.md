@@ -8,7 +8,7 @@
 ## Marcelo Bastos
 
 i build software and turn data into decisions.
-[one or two lines about what you're working on now.]
+I'm currently working on a streamlit dashboard and next website.
 
 ### stack
 
@@ -21,5 +21,5 @@ i build software and turn data into decisions.
 
 ### Connect
 
-[m-bastos.com](https://m-bastos.com) · [email]
+[m-bastos.com](https://m-bastos.com]
 [LinkedIn](https://linkedin.com/in/batxelo)
