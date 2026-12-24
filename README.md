@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner@1x.png">
-    <img src="assets/banner@1x.png" alt="batxelo" width="100%">
+    <source media="(prefersecolor-scheme: light)" srcset="assets/lines@2x.png">
+    <img src="assets/lines@2x.png" alt="batxelo" width="100%">
   </picture>
 </p>
 
